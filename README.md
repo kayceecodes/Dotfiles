@@ -7,6 +7,7 @@
 6. /usr/share/cinnamon/js/ui/windowManager.js
 7. ~/.config/powerline-go/gruvbox-ai-gen1.json
 8. ~/.themes/Gruvbox-Dark-Custom/ 
+9. ~/.config/nvim/ (symlink to ~/.dotfiles/nvim)
 
 #Directions
 - Example title - Edit made file if there was one
