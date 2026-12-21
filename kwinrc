@@ -30,7 +30,7 @@ TopLeft=ApplicationLauncher
 [NightColor]
 Active=true
 Mode=Constant
-NightTemperature=6100
+NightTemperature=5600
 
 [Plugins]
 cubeEnabled=true
